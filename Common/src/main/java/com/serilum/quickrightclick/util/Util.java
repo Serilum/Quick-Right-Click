@@ -1,6 +1,6 @@
 package com.serilum.quickrightclick.util;
 
-import com.natamus.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.ItemFunctions;
 import com.serilum.quickrightclick.data.Variables;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.InteractionHand;

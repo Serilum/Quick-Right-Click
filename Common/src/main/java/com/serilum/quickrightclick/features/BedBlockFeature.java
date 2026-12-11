@@ -1,6 +1,6 @@
 package com.serilum.quickrightclick.features;
 
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.quickrightclick.config.ConfigHandler;
 import com.serilum.quickrightclick.data.Variables;
 import com.serilum.quickrightclick.util.Util;
